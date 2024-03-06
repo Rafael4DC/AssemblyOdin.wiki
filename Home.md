@@ -15,3 +15,5 @@ The current manual system consists of teachers manually marking students' attend
 ## Proposed Solution
 
 A proposed solution is the implementation of an automated management system, where points are managed via an automated system. Teachers mark the attendance of students in both practical and theoretical classes. With these points, a system will automatically detect when a student uses their points on gaming computers via tracking software, deducting the necessary points. This solution will avoid human error and the time waste caused by manually going about all these processes.
+
+*Thank you for exploring our project documentation.*
