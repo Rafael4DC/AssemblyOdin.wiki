@@ -1,8 +1,8 @@
 # Assembly Odin
 
 - [Overview](https://github.com/Rafael4DC/AssemblyOdin/wiki)
+---
 - [Project Plan](project-plan.md)
-- [Technical Specifications](technical-specifications.md)
 - [User Interface](user-interface.md)
 - [Data Model](data-model.md)
 - [Implementation Details](implementation-details.md)
@@ -10,8 +10,7 @@
   - [Frontend](frontend.md)
 - [Testing](testing.md)
   - [Unit Tests](unit-tests.md)
-  - [Acceptance Tests](acceptance-tests.md)
+---
 - [Deployment](deployment.md)
 - [Troubleshooting](troubleshooting.md)
-- [Contributing](contributing.md)
 - [Roadmap](roadmap.md)
