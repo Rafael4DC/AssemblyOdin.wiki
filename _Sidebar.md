@@ -15,6 +15,6 @@
 - [Troubleshooting](troubleshooting.md)
 - [Roadmap](https://github.com/users/Rafael4DC/projects/3/views/3)
 - [Sprints](https://github.com/Rafael4DC/AssemblyOdin/wiki/Sprints)
-- [Sprint 0](sprint-0.md)
-- [Sprint 1](https://github.com/Rafael4DC/AssemblyOdin/wiki/sprint%E2%80%900.md)
+- [Sprint 0](https://github.com/Rafael4DC/AssemblyOdin/wiki/sprint%E2%80%900.md)
+- [Sprint 1](https://github.com/Rafael4DC/AssemblyOdin/wiki/sprint%E2%80%901.md)
 
