@@ -2,6 +2,8 @@
 
 - [Overview](https://github.com/Rafael4DC/AssemblyOdin/wiki)
 ---
+- [Guide of Business Rules](https://github.com/Rafael4DC/AssemblyOdin/wiki/BusinessRules)
+
 - [Project Plan](project-plan.md)
 - [User Interface](user-interface.md)
 - [Data Model](data-model.md)
