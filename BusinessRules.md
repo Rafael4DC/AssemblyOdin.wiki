@@ -1,5 +1,5 @@
 # Introduction: 
-Briefly explain the purpose of the document and the scope of the domain model.
+This document serves as an authoritative guide to the domain model of our educational system. Its primary purpose is to delineate the structure and relationships of various entities that collectively represent the functional and data-driven aspects of our application. It is intended for use by developers, project managers, and stakeholders to gain a comprehensive understanding of how the application's backend is organized, the roles of different user types, and how the academic process is managed and tracked within the system.
 
 # Domain Model Overview: 
 <p align="center">
