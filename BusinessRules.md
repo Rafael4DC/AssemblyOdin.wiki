@@ -38,11 +38,12 @@ The domain model for our application is designed to facilitate the management an
 
 * VOCs are tied to both Curricular Units and Students, reflecting the pratical classes students have attended.
 
-# Detailed Entity Descriptions: 
-Break down each entity, describing its purpose, attributes, and relationships with other entities.
+# Business Rules:
 
-# Business Rules: 
-For each entity or process, detail the business rules that apply. Group them by type (validation, operational, etc.) for clarity.
+## Validation Rules
 
-# Examples and Use Cases: 
-Provide examples or use cases that illustrate how the business rules apply in real-world scenarios.
+
+## Operational Rules
+
+
+## Data Integrity Rules
