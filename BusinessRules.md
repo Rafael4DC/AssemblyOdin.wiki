@@ -15,7 +15,7 @@ The domain model for our application is designed to facilitate the management an
 
 * Teacher: Another subset of users, these are the educators responsible for delivering courses and assessing students' progress.
 
-* Role: Defines the various roles that users can have, each role encapsulating a set of permissions and responsibilities.
+* Role: Defines the various roles that users can have, each role encapsulating a set of permissions and responsibilities (e.g., student, teacher, admin).
 
 * Tech: Represents a theory class that students enroll in, with details on the schedule, summary of the class and associated curricular units.
 
@@ -28,7 +28,7 @@ The domain model for our application is designed to facilitate the management an
 
 ## Relationships Overview:
 
-* Users are linked to Roles, indicating the type of user within the system (e.g., student, teacher, admin).
+* Users are linked to Roles, indicating the type of user within the system.
 
 * Teachers are associated with Techs, indicating which teacher is responsible for which theory class.
 
