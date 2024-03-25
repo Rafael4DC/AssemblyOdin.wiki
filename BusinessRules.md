@@ -41,12 +41,32 @@ The domain model for our application is designed to facilitate the management an
 # Business Rules:
 
 ## Validation Rules
-- [x] #6 
-- [ ] #7 
-- [ ] #8
-- [ ] #9
+
 
 ## Operational Rules
+
+### Role Overview
+In the application, access and permissions are determined based on roles to ensure that each user interacts with the system in a way that aligns with their responsibilities and needs. The system defines three primary roles: Student, Teacher, and Admin, each with distinct access levels and functionalities.
+
+#### Student Role:
+Class Enrollment: Students can enroll in practical classes using points.
+Gaming Access: Points can also be utilized for time on gaming computers.
+Practical Class Submission: Students have the ability to create and submit practical class projects for approval.
+Teacher Role:
+Class Management: Teachers are empowered to create both theoretical and practical classes.
+Attendance Tracking: They can mark attendance for students in theoretical classes.
+Summary Creation: Teachers can write summaries for the classes they conduct.
+Practical Class Approval: They have the authority to review and approve or reject students' practical class submissions.
+Admin Role:
+Full Application Access: Admins possess comprehensive access to all application functionalities. This includes, but is not limited to, user management (students and teachers), class management, system settings adjustments, and overview of all submissions and approvals.
+This structured approach ensures that the application provides an appropriate, secure, and efficient environment for each user type, facilitating a streamlined educational and administrative experience.
+
+
+
+
+
+
+
 
 
 ## Data Integrity Rules
