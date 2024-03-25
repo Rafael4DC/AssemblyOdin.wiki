@@ -41,7 +41,10 @@ The domain model for our application is designed to facilitate the management an
 # Business Rules:
 
 ## Validation Rules
-
+- [ ] #6 
+- [ ] #7 
+- [ ] #8
+- [ ] #9
 
 ## Operational Rules
 
