@@ -20,3 +20,6 @@
 - [Sprint 0](https://github.com/Rafael4DC/AssemblyOdin/wiki/sprint%E2%80%900.md)
 - [Sprint 1](https://github.com/Rafael4DC/AssemblyOdin/wiki/sprint‐1.md)
 
+---
+- [Filter vs Interceptor](https://github.com/Rafael4DC/AssemblyOdin/wiki/filtervsinterceptor)
+
