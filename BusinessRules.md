@@ -3,7 +3,7 @@ This document serves as an authoritative guide to the domain model of our educat
 
 # Domain Model Overview: 
 <p align="center">
-  <img src="https://github.com/Rafael4DC/AssemblyOdin/assets/80893506/05c0c470-fea7-464a-8521-4732800664c8" alt="a"/>
+  <img src="https://github.com/Rafael4DC/AssemblyOdin/assets/80893506/79bb8ed7-1636-4c6d-8b2d-c924f4cd87ee" alt="a"/>
 </p>
 The domain model for our application is designed to facilitate the management and tracking of educational activities within Assembly. It consists of several interrelated entities that reflect the organization of the institution, its users, and the educational processes.
 
@@ -44,6 +44,37 @@ The domain model for our application is designed to facilitate the management an
 
 
 ## Operational Rules
+
+### Role Overview
+
+In the application, access and permissions are determined based on roles to ensure that each user interacts with the system in a way that aligns with their responsibilities and needs. The system defines three primary roles: Student, Teacher, and Admin, each with distinct access levels and functionalities.
+
+#### Student Role:
+
+* Class Enrollment: Students can enroll in Theorical classes.
+* Gaming Access: Points can be utilized for time on gaming computers.
+* Practical Class Submission: Students have the ability to create and submit practical class that need approval.
+
+
+#### Teacher Role:
+
+* Class Management: Teachers are empowered to create theoretical classes.
+* Attendance Tracking: They can mark attendance for students in theoretical classes.
+* Summary Creation: Teachers can write summaries for the classes they conduct.
+* Practical Class Approval: They have the authority to review and approve or reject students practical class submissions.
+
+#### Admin Role:
+* Full Application Access: Admins possess comprehensive access to all application functionalities. This includes, but is not limited to, user management (students and teachers), class management, system settings adjustments, and overview of all submissions and approvals.
+
+
+### 
+
+
+
+
+
+
+
 
 
 ## Data Integrity Rules
