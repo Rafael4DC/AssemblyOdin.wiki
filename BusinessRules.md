@@ -19,7 +19,7 @@ The domain model for our application is designed to facilitate the management an
 
 * Tech: Represents a theory class that students enroll in, with details on the schedule, summary of the class and associated curricular units.
 
-* Tech Students: This junction table is utilized to record the attendance of students in theory classes.
+* Class Attendance: This junction table is utilized to record the attendance of students in theory classes.
 
 * Curricular Unit: Encapsulates the academic content covered in courses, outlining the subject matter and its objectives.
 
@@ -32,7 +32,7 @@ The domain model for our application is designed to facilitate the management an
 
 * Teachers are associated with Techs, indicating which teacher is responsible for which theory class.
 
-* //Students are linked to Techs through the Tech_Students entity, allowing for the association of a student with one or more technical courses.
+* //Students are linked to Techs through the ClassAttendance entity, allowing for the association of a student with one or more technical courses.
 
 * Techs are associated with Curricular Units, specifying the academic content that will be taught in each course.
 
@@ -41,6 +41,79 @@ The domain model for our application is designed to facilitate the management an
 # Business Rules:
 
 ## Validation Rules
+
+### Users
+
+#### Username:
+
+* Not Null: Validates that the username field is not left empty upon user creation or update.
+* Format/Content: 
+
+#### Email:
+
+* Not Null: Ensures the email field is filled out, preventing blank entries.
+* Email Format: Validates that the entered email conforms to a standard email format (e.g., user@example.com).
+
+
+### Student
+
+#### Credits
+
+* Not Null: The value begins at the default 0, as it cannot be null.
+* Range Validation: Points may be deducted, resulting in negative totals, if students play the game outside the designated time frame.
+
+### Role
+
+#### Name
+
+* Unique: The name field is enforced to be unique across all Role entries in the database. This uniqueness constraint prevents duplicate roles from being created, ensuring that each role name represents a distinct set of permissions or access levels within the system.
+* Not Null: Every role must have a name specified upon creation or updating.
+
+### Tech
+
+#### Date
+
+* Validation Concerns: The date must not be earlier than today's date.
+
+#### Summary
+
+* Not Null:  This is critical for understanding the context and application of the technology within the educational framework.
+
+
+### Class Attendance
+
+#### Attended
+
+Not Null: This field is critical for accurately tracking and analyzing student participation in classes.
+
+### Curricular Unit
+
+#### Name
+
+* Not Null: This requirement guarantees that all curricular units are identifiable and can be referenced by their specific names.
+* Uniqueness: Facilitate clearer identification and differentiation between units.
+
+#### Description
+
+* Not Null: This ensures that each curricular unit includes a description outlining its content, goals, or any other relevant details.
+
+### Voc
+
+#### Description
+
+* Not Null: This rule ensures that all entries provide meaningful context about the activity.
+
+#### Approved
+
+* Not Null: The non-nullable constraint ensures that the approval status is explicitly recorded for every activity, clarifying its standing or acceptance within the pratical classes.
+
+#### Date
+
+* Validation Concerns: The date must not be earlier than today's date.
+
+#### Length
+
+* 
 
 
 ## Operational Rules
@@ -65,16 +138,3 @@ In the application, access and permissions are determined based on roles to ensu
 
 #### Admin Role:
 * Full Application Access: Admins possess comprehensive access to all application functionalities. This includes, but is not limited to, user management (students and teachers), class management, system settings adjustments, and overview of all submissions and approvals.
-
-
-### 
-
-
-
-
-
-
-
-
-
-## Data Integrity Rules
