@@ -42,8 +42,8 @@ For the purposes of authentication, Filters offer several distinct advantages:
 
 
 ## References
-https://xinghua24.github.io/SpringBoot/Spring-Boot-Filters-and-Interceptors/
-https://bootcamptoprod.com/spring-interceptors-vs-filters-ultimate-comparison/
+https://xinghua24.github.io/SpringBoot/Spring-Boot-Filters-and-Interceptors/ <br>
+https://bootcamptoprod.com/spring-interceptors-vs-filters-ultimate-comparison/ <br>
 https://www.baeldung.com/spring-mvc-handlerinterceptor-vs-filter
 
 
