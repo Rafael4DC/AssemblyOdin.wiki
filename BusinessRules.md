@@ -138,3 +138,15 @@ In the application, access and permissions are determined based on roles to ensu
 
 #### Admin Role:
 * Full Application Access: Admins possess comprehensive access to all application functionalities. This includes, but is not limited to, user management (students and teachers), class management, system settings adjustments, and overview of all submissions and approvals.
+
+
+### Voc Overview
+
+Voc refers to the practical class sessions that students initiate when needed. After a student has completed a class, it is then subject to a teacher's review for validation and approval.
+
+#### Started and Ended:
+
+* Each practical pratical class is marked with a start and end date to track the duration of a student’s engagement. Upon completion of a VOC, students are awarded points, the quantity of which is determined by the time spent in that practical session.
+
+
+
