@@ -68,7 +68,7 @@ Voc refers to the practical class sessions that students are required to do week
 
 #### Started and Ended:
 
-* Each practical class is marked with a start and end date to track the duration of a student’s engagement. Upon completion of a VOC, students are awarded points, the quantity of which is determined by the time spent in that practical session.
+* Each practical class is marked with a start and end date to track the duration of a student’s engagement. Upon completion of a Voc, students are awarded points, the quantity of which is determined by the time spent in that practical session.
 
 
 ## Domain Model Specification
