@@ -149,4 +149,11 @@ Voc refers to the practical class sessions that students are required to do week
 * Each practical class is marked with a start and end date to track the duration of a student’s engagement. Upon completion of a VOC, students are awarded points, the quantity of which is determined by the time spent in that practical session.
 
 
+## Domain Model Specification
+
+Assembly Odin is an application designed to monitor the points students accumulate by attending and participating in classes. The system will be structured with three user roles: admin, students, and teachers. Students will exclusively access their class schedules, accumulated points, and create  practical sessions. Teachers will possess all student capabilities but can also schedule theoretical lessons, record attendance, and approve practical classes. Administrators will have unrestricted access to all functionalities of the system.
+
+For each theoretical class, essential information such as the scheduled date and a summary of the lesson will be required. An attendance tracker for each student will ensure accurate recording of their presence. Practical Classes will specify starting and ending times to facilitate the accurate computation of points based on class attendance duration. Additionally, each class will include a detailed description and require a teacher's confirmation to validate that the practical session was conducted according to requirements.
+
+Furthermore, both theoretical and practical classes will be linked to a specific curricular unit, outlining the fundamental topics addressed in the course throughout its duration.
 
